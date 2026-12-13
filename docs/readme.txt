@@ -14,7 +14,7 @@
 1. INTRODUCTION
 ===============
 
-Vandomizer is a vanilla randomizer mod for GZDoom. By "vanilla randomizer", I mean
+Brutalomizer is a brutal randomizer fork of "vandomizer" for GZDoom. By "brutal randomizer", I mean
 that the mod does not include any custom weapons or monsters - rather, it merely
 randomizes the pre-existing things. The mod provides three different modes of
 randomization:
@@ -38,8 +38,8 @@ randomization:
 2. REQUIREMENTS & LIST OF COMPATIBLE IWADS
 ==========================================
 
-Vandomizer requires GZDoom 4.3.0 at a minimum to run. It is currently compatible with
-the following IWADs:
+Brutalomizer requires GZDoom 4.3.0 at a minimum to run. 
+It is currently compatible withthe following IWADs:
 
 doom.wad
 doom2.wad
@@ -47,6 +47,8 @@ plutonia.wad
 tnt.wad
 doom_complete.pk3 (untested, play at your own risk)
 heretic.wad
+
+and Brutal Doom (v21 or v22)
 
 Compatibility with other gameplay mods is neither guaranteed nor necessarily planned.
 
@@ -64,11 +66,11 @@ GZDoom.
 4. CHANGING THE RANDOMIZATION MODE
 ==================================
 
-The randomization mode is controlled by a cvar named vd_spawnmode. There's an added
-submenu within GZDoom's option menu named "Vandomizer Settings" where the randomization
+The randomization mode is controlled by a cvar named bd_spawnmode. There's an added
+submenu within GZDoom's option menu named "Brutalomizer Settings" where the randomization
 mode can be changed between the three different modes.
 
-Alternatively, you can change the cvar through the console by typing "vd_spawnmode #",
+Alternatively, you can change the cvar through the console by typing "bd_spawnmode #",
 where # is an integer value between 0 and 3. The respective modes for each value are as
 follows:
 
@@ -112,4 +114,5 @@ the original.
 7. CREDITS
 ==========
 
-Vandomizer is created by Santtu "MFG38" Pesonen.
+Santtu "MFG38" Pesonen - original "vandomizer" mod
+IDDQD_1337 - Fork creator
